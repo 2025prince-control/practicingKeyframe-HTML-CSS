@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .loading{
+                font-size:30px;
+                font-family:Arial, sans-serif;
+                font-weight:bold;
+                color:white;
+                line-height:50px;
+                animation:blink 1s infinite;
+            }
+            @keyframes blink{
+                from{
+                    color:red;
+                }
+                to{
+                    color:blue;
+                }
+            }
+            .spinner{
+                width:80px;
+                height:80px;
+                border:8px solid lightgray;
+                border-top:8px solid blue;
+                border-radius:50%;
+                animation:spin 1s linear infinite;
+                margin-top:40px;
+            }
+            @keyframes spin{
+                from{
+                    transform:rotate(0deg);
+                }   
+                to{
+                    transform:rotate(360deg);
+                }}
+                .dot {
+                width: 30px;
+                height: 30px;
+                    background: black;
+                    border-radius: 50%;
+                    display: inline-block; 
+                    animation: bounce 0.5s infinite alternate;
+                    margin-bottom: 30px;
+        }
+
+
+        @keyframes bounce {
+            from { transform: translateY(0px); }
+            to { transform: translateY(35px); }
+        }
+        .LOGO{
+            width:100px;
+            height:100px;
+            background:orange;
+            position:relative;
+            animation:bounceLogo 1s infinite alternate;
+            text-align:center;
+            line-height:100px;
+            margin-bottom:80px;
+        }
+        @keyframes bounceLogo{
+            from{ top:0px; }
+            to{ top:50px; }
+        }
+        .bar{
+                width: 300px;
+                height: 30px;
+                background-color: aliceblue;
+                border:2px solid black;
+                margin-bottom: 60px;
+            }
+            .fill{
+                width: 0%;
+                height: 100%;
+                background-color: darkgreen;
+                animation: progress 2s linear infinite;
+            }
+
+        @keyframes progress{
+            from{ width:0%; }
+            to{ width:100%; }
+        }
+
+        </style>
+    </head>
+    <body>
+        <h3>Task 1: Blinking Text Loader</h3>
+        <h2 class="loading">Loading...</h2>
+        <h3>Task 2: Rotating Circular Loader</h3>
+        <div class="spinner"></div>
+        <h3>Task 3: Bouncing Dots</h3>
+         <div class="dot"></div>
+         <div class="dot"></div>
+         <div class="dot"></div>
+         <h3>Task 4: Bouncing LOGO in box</h3>
+         <h2 class="LOGO">LOGO</h2>
+         <h2>Task 5: Sliding Progress Bar</h2>
+        <div class="bar">
+        <div class="fill"></div>
+         </div>       
+
+    </body>
+</html>
